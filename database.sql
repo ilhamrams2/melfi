@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS db_berita;
+USE db_berita;
+
+CREATE TABLE IF NOT EXISTS berita (
+    id_berita INT AUTO_INCREMENT PRIMARY KEY,
+    kategori VARCHAR(30) NOT NULL,
+    judul VARCHAR(255) NOT NULL,
+    konten TEXT NOT NULL,
+    tanggal DATE NOT NULL,
+    gambar VARCHAR(255) NOT NULL
+);
